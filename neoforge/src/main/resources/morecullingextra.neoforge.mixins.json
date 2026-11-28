@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "verbose": true,
+  "minVersion": "0.8",
+  "package": "ca.fxco.morecullingextra.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BakedModel_apiMixin",
+    "BeaconBlock_glassMixin",
+    "BlockModel_Mixin",
+    "BlockState_Mixin",
+    "CullingUtilsMixin",
+    "Deserializer_cullFaceMixin",
+    "HalfTransparentBlock_beaconMixin",
+    "IronBarsBlock_glassMixin",
+    "SimpleBakedModel_Mixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

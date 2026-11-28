@@ -21,7 +21,7 @@ links=["mod_menu.discord=https://discord.gg/SGFDrvA"]
 sources="https://github.com/JustHari01/More-Culling-Extra-1.21.1-Port"
 
 [[mixins]]
-config = "${mod_id}.mixins.json"
+config = "${mod_id}.neoforge.mixins.json"
 
 [[dependencies.${mod_id}]] #optional
     modId="neoforge" #mandatory
