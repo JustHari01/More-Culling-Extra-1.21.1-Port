@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "morecullingextra",
+  "version": "${mod_version}",
+  "name": "More Culling Extra (UNOFFICIAL)",
+  "description": "Unofficial 1.21.1 port of More Culling Extra by FX - PR0CESS. Adds three extra glass and beacon culling behaviors.",
+  "authors": [
+    "FX - PR0CESS",
+    "1Foxy2",
+    "JustHari01 (unofficial port)"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/morecullingextra",
+    "sources": "https://github.com/JustHari01/More-Culling-Extra-1.21.1-Port",
+    "issues": "https://github.com/JustHari01/More-Culling-Extra-1.21.1-Port/issues",
+    "repo": "https://github.com/JustHari01/More-Culling-Extra-1.21.1-Port"
+  },
+  "icon": "assets/morecullingextra/MoreCullingExtra.png",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ca.fxco.morecullingextra.MoreCullingExtraFabric"
+    ]
+  },
+  "mixins": [
+    "morecullingextra.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "moreculling": ">=1.0.11"
+  },
+  "recommends": {
+    "carpet-fixes": "*",
+    "memoryleakfix": "*"
+  },
+  "suggests": {
+    "memoryleakfix": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/SGFDrvA"
+      }
+    }
+  }
+}

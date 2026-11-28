@@ -1,0 +1,58 @@
+modLoader="javafml" #mandatory
+loaderVersion="[4,)" #mandatory
+license="${license}"
+
+
+[[mods]] #mandatory
+modId="${mod_id}" #mandatory
+version="${mod_version}" #mandatory
+displayName="${mod_name}" #mandatory
+#updateJSONURL="https://change.me.example.invalid/updates.json" #optional
+displayURL="https://modrinth.com/mod/morecullingextra" #optional
+issueTrackerURL="https://github.com/JustHari01/More-Culling-Extra-1.21.1-Port/issues" #optional
+logoFile="assets/morecullingextra/MoreCullingExtra.png" #optional
+#credits="" #optional
+authors="${mod_author}" #optional
+description='''${description}'''
+
+[modproperties.modmenu]
+badges=["client"]
+links=["mod_menu.discord=https://discord.gg/SGFDrvA"]
+sources="https://github.com/JustHari01/More-Culling-Extra-1.21.1-Port"
+
+[[mixins]]
+config = "${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]] #optional
+    modId="neoforge" #mandatory
+    type="required" #mandatory
+    versionRange="${neoforge_loader_version_range}" #mandatory
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="moreculling"
+    type="required"
+    versionRange="[1.0.11,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="sodium"
+    type="incompatible"
+    versionRange="[, 0.6.7)"
+    ordering="AFTER"
+    side="BOTH"
+
+# Features are specific properties of the game environment, that you may want to declare you require. This example declares
+# that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
+# stop your mod loading on the server for example.
+#[features.${mod_id}]
+#openGLVersion="[3.2,)"
